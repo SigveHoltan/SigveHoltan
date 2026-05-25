@@ -19,7 +19,7 @@ IT-student with telecommuniaction degree certificate.
 - Windows Server
 - Ubuntu
 - pfSense
-- WireShark
+- Wireshark
 - Wazuh
 
   
